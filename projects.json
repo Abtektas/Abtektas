@@ -86,5 +86,9 @@
   "mavlink/mavlink-devguide": {
     "name": "MAVLink Developer Guide",
     "summary": "MAVLink developer guide: the system ID page names ArduPilot 4.7's MAV_SYSID instead of the renamed SYSID_THISMAV, with a link that resolves again."
+  },
+  "mavlink/rust-mavlink": {
+    "name": "rust-mavlink",
+    "summary": "Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped."
   }
 }
