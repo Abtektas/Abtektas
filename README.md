@@ -40,7 +40,7 @@ Drone flight stack: QuadPlane tailsitter setup, SITL autotest and HAL test fixes
 - ✅ [AP_HAL: fix DSP_test reading past the end of gyro_frames](https://github.com/ArduPilot/ardupilot/pull/34502) <sub>merged Oct 6, 2026</sub>
 
 #### [rust-mavlink](https://github.com/mavlink/rust-mavlink)
-MAVLink implementation written in Rust
+Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped.
 
 - 👍 [bindgen: keep unknown enum values in an Unknown variant](https://github.com/mavlink/rust-mavlink/pull/580) <sub>approved, opened Nov 25, 2026</sub>
 
@@ -200,4 +200,4 @@ Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Si
 - ⏳ [mlxrunner: load gemma4 experts in the mlx-lm switch_glu layout](https://github.com/ollama/ollama/pull/18631) <sub>in review, opened Sep 24, 2026</sub>
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Last updated Nov 26, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
+<sub>Last updated Nov 28, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
