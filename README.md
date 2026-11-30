@@ -24,7 +24,14 @@ Read-only macOS check for hidden crypto miners (XMRig) and the LaunchAgents that
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**81** pull requests to **23** projects · ✅ 63 merged · 👍 1 approved · ⏳ 12 in review · 📝 1 draft · ✖️ 4 closed
+**81** pull requests to **23** projects · ✅ 64 merged · 👍 1 approved · ⏳ 11 in review · 📝 1 draft · ✖️ 4 closed
+
+#### [MAVProxy](https://github.com/ArduPilot/MAVProxy)
+MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp and current parameter names in modules.
+
+- ✅ [tuneopt, misc, instructor: use current parameter names](https://github.com/ArduPilot/MAVProxy/pull/1801) <sub>merged Nov 30, 2026</sub>
+- ✅ [OpenDroneID: use the UTC epoch for the 2019 timestamp](https://github.com/ArduPilot/MAVProxy/pull/1767) <sub>merged Oct 8, 2026</sub>
+- ✅ [rline: don't let a short completion rule break the others](https://github.com/ArduPilot/MAVProxy/pull/1765) <sub>merged Oct 1, 2026</sub>
 
 #### [MAVLink Developer Guide](https://github.com/mavlink/mavlink-devguide)
 MAVLink developer guide: the system ID page names ArduPilot 4.7's MAV_SYSID instead of the renamed SYSID_THISMAV, with a link that resolves again.
@@ -104,13 +111,6 @@ Go MAVLink library: CRC extra of messages with a single char field, found by cro
 Symbolic regression library: pandas DataFrame column-name handling.
 
 - ✅ [fix: keep DataFrame column names that are str subclasses](https://github.com/astroautomata/PySR/pull/1441) <sub>merged Nov 22, 2026</sub>
-
-#### [MAVProxy](https://github.com/ArduPilot/MAVProxy)
-MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp and current parameter names in modules.
-
-- ⏳ [tuneopt, misc, instructor: use current parameter names](https://github.com/ArduPilot/MAVProxy/pull/1801) <sub>in review, opened Nov 21, 2026</sub>
-- ✅ [OpenDroneID: use the UTC epoch for the 2019 timestamp](https://github.com/ArduPilot/MAVProxy/pull/1767) <sub>merged Oct 8, 2026</sub>
-- ✅ [rline: don't let a short completion rule break the others](https://github.com/ArduPilot/MAVProxy/pull/1765) <sub>merged Oct 1, 2026</sub>
 
 #### [MAVROS](https://github.com/mavlink/mavros)
 MAVLink to ROS 2 bridge: missing PX4 custom flight modes, including the Position Slow and Orbit sub modes.
@@ -200,4 +200,4 @@ Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Si
 - ⏳ [mlxrunner: load gemma4 experts in the mlx-lm switch_glu layout](https://github.com/ollama/ollama/pull/18631) <sub>in review, opened Sep 24, 2026</sub>
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Last updated Nov 28, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
+<sub>Last updated Nov 30, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
