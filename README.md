@@ -24,11 +24,12 @@ Read-only macOS check for hidden crypto miners (XMRig) and the LaunchAgents that
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**81** pull requests to **23** projects · ✅ 64 merged · 👍 1 approved · ⏳ 11 in review · 📝 1 draft · ✖️ 4 closed
+**82** pull requests to **23** projects · ✅ 64 merged · 👍 2 approved · ⏳ 11 in review · 📝 1 draft · ✖️ 4 closed
 
 #### [MAVProxy](https://github.com/ArduPilot/MAVProxy)
 MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp and current parameter names in modules.
 
+- ⏳ [tuneopt: correct the Copter 3.6 options and hint at RCn_OPTION 219](https://github.com/ArduPilot/MAVProxy/pull/1812) <sub>in review, opened Dec 2, 2026</sub>
 - ✅ [tuneopt, misc, instructor: use current parameter names](https://github.com/ArduPilot/MAVProxy/pull/1801) <sub>merged Nov 30, 2026</sub>
 - ✅ [OpenDroneID: use the UTC epoch for the 2019 timestamp](https://github.com/ArduPilot/MAVProxy/pull/1767) <sub>merged Oct 8, 2026</sub>
 - ✅ [rline: don't let a short completion rule break the others](https://github.com/ArduPilot/MAVProxy/pull/1765) <sub>merged Oct 1, 2026</sub>
@@ -41,7 +42,7 @@ MAVLink developer guide: the system ID page names ArduPilot 4.7's MAV_SYSID inst
 #### [ArduPilot](https://github.com/ArduPilot/ardupilot)
 Drone flight stack: QuadPlane tailsitter setup, SITL autotest and HAL test fixes.
 
-- ⏳ [Sub: fix two motor detection problems and add a MotorDetect autotest](https://github.com/ArduPilot/ardupilot/pull/35388) <sub>in review, opened Nov 25, 2026</sub>
+- 👍 [Sub: fix two motor detection problems and add a MotorDetect autotest](https://github.com/ArduPilot/ardupilot/pull/35388) <sub>approved, opened Nov 25, 2026</sub>
 - ✅ [autotest: fix and re-enable Plane.TerrainRally](https://github.com/ArduPilot/ardupilot/pull/34517) <sub>merged Oct 12, 2026</sub>
 - ⏳ [Plane: set tailsitter enable before creating the VTOL AHRS view](https://github.com/ArduPilot/ardupilot/pull/34643) <sub>in review, opened Oct 6, 2026</sub>
 - ✅ [AP_HAL: fix DSP_test reading past the end of gyro_frames](https://github.com/ArduPilot/ardupilot/pull/34502) <sub>merged Oct 6, 2026</sub>
@@ -200,4 +201,4 @@ Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Si
 - ⏳ [mlxrunner: load gemma4 experts in the mlx-lm switch_glu layout](https://github.com/ollama/ollama/pull/18631) <sub>in review, opened Sep 24, 2026</sub>
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Last updated Nov 30, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
+<sub>Last updated Dec 2, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
