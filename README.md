@@ -24,10 +24,20 @@ Read-only macOS check for hidden crypto miners (XMRig) and the LaunchAgents that
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**82** pull requests to **23** projects · ✅ 64 merged · 👍 2 approved · ⏳ 11 in review · 📝 1 draft · ✖️ 4 closed
+**83** pull requests to **23** projects · ✅ 64 merged · 👍 3 approved · ⏳ 11 in review · 📝 1 draft · ✖️ 4 closed
+
+#### [QGroundControl](https://github.com/mavlink/qgroundcontrol)
+Ground control station: MAVLink COMMAND_INT support, flight-mode list, mission command handling and setup pages for parameters PX4 v1.18 renamed.
+
+- ⏳ [fix(PX4): show setup rows for parameters PX4 v1.18 and main renamed](https://github.com/mavlink/qgroundcontrol/pull/15530) <sub>in review, opened Dec 3, 2026</sub>
+- ✅ [fix(Vehicle): keep the AVAILABLE_MODES seq after downloading the modes](https://github.com/mavlink/qgroundcontrol/pull/15320) <sub>merged Oct 18, 2026</sub>
+- ✅ [fix(PX4): send DO_REPOSITION as COMMAND_INT when supported](https://github.com/mavlink/qgroundcontrol/pull/15187) <sub>merged Oct 16, 2026</sub>
+- ✖️ [test(Vehicle): port SetHomeTest to the current GPS position API](https://github.com/mavlink/qgroundcontrol/pull/15311) <sub>closed Oct 16, 2026</sub>
+- ✅ [fix(Vehicle): send DO_SET_HOME as COMMAND_INT when supported](https://github.com/mavlink/qgroundcontrol/pull/15186) <sub>merged Oct 15, 2026</sub>
+- ✅ [fix(MissionManager): restore mission commands lost to broken enum translations](https://github.com/mavlink/qgroundcontrol/pull/15185) <sub>merged Sep 29, 2026</sub>
 
 #### [MAVProxy](https://github.com/ArduPilot/MAVProxy)
-MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp and current parameter names in modules.
+MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp, current parameter names in modules and tuneopt options.
 
 - ⏳ [tuneopt: correct the Copter 3.6 options and hint at RCn_OPTION 219](https://github.com/ArduPilot/MAVProxy/pull/1812) <sub>in review, opened Dec 2, 2026</sub>
 - ✅ [tuneopt, misc, instructor: use current parameter names](https://github.com/ArduPilot/MAVProxy/pull/1801) <sub>merged Nov 30, 2026</sub>
@@ -40,7 +50,7 @@ MAVLink developer guide: the system ID page names ArduPilot 4.7's MAV_SYSID inst
 - ✅ [mavlink_id_assignment: ArduPilot system ID parameter is MAV_SYSID since 4.7](https://github.com/mavlink/mavlink-devguide/pull/804) <sub>merged Nov 26, 2026</sub>
 
 #### [ArduPilot](https://github.com/ArduPilot/ardupilot)
-Drone flight stack: QuadPlane tailsitter setup, SITL autotest and HAL test fixes.
+Drone flight stack: QuadPlane tailsitter setup, Sub motor detection with a new autotest, SITL autotest and HAL test fixes.
 
 - 👍 [Sub: fix two motor detection problems and add a MotorDetect autotest](https://github.com/ArduPilot/ardupilot/pull/35388) <sub>approved, opened Nov 25, 2026</sub>
 - ✅ [autotest: fix and re-enable Plane.TerrainRally](https://github.com/ArduPilot/ardupilot/pull/34517) <sub>merged Oct 12, 2026</sub>
@@ -158,16 +168,7 @@ Flight log analysis for ULog files: an analyzer for lost EKF position aiding.
 #### [Gazebo Sensors](https://github.com/gazebosim/gz-sensors)
 Robot simulator sensor models: air pressure sensor SDF configuration.
 
-- ⏳ [Load reference_altitude from SDF in AirPressureSensor](https://github.com/gazebosim/gz-sensors/pull/684) <sub>in review, opened Oct 18, 2026</sub>
-
-#### [QGroundControl](https://github.com/mavlink/qgroundcontrol)
-Ground control station: MAVLink COMMAND_INT support, flight-mode list and mission command handling.
-
-- ✅ [fix(Vehicle): keep the AVAILABLE_MODES seq after downloading the modes](https://github.com/mavlink/qgroundcontrol/pull/15320) <sub>merged Oct 18, 2026</sub>
-- ✅ [fix(PX4): send DO_REPOSITION as COMMAND_INT when supported](https://github.com/mavlink/qgroundcontrol/pull/15187) <sub>merged Oct 16, 2026</sub>
-- ✖️ [test(Vehicle): port SetHomeTest to the current GPS position API](https://github.com/mavlink/qgroundcontrol/pull/15311) <sub>closed Oct 16, 2026</sub>
-- ✅ [fix(Vehicle): send DO_SET_HOME as COMMAND_INT when supported](https://github.com/mavlink/qgroundcontrol/pull/15186) <sub>merged Oct 15, 2026</sub>
-- ✅ [fix(MissionManager): restore mission commands lost to broken enum translations](https://github.com/mavlink/qgroundcontrol/pull/15185) <sub>merged Sep 29, 2026</sub>
+- 👍 [Load reference_altitude from SDF in AirPressureSensor](https://github.com/gazebosim/gz-sensors/pull/684) <sub>approved, opened Oct 18, 2026</sub>
 
 #### [Magistrala](https://github.com/absmach/magistrala)
 IoT platform: message reader time bounds, CLI docs and certificate Makefile fixes.
@@ -201,4 +202,4 @@ Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Si
 - ⏳ [mlxrunner: load gemma4 experts in the mlx-lm switch_glu layout](https://github.com/ollama/ollama/pull/18631) <sub>in review, opened Sep 24, 2026</sub>
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Last updated Dec 2, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
+<sub>Last updated Dec 3, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
