@@ -5,7 +5,7 @@
   },
   "ArduPilot/ardupilot": {
     "name": "ArduPilot",
-    "summary": "Drone flight stack: QuadPlane tailsitter setup, SITL autotest and HAL test fixes."
+    "summary": "Drone flight stack: QuadPlane tailsitter setup, Sub motor detection with a new autotest, SITL autotest and HAL test fixes."
   },
   "ArduPilot/ardupilot_wiki": {
     "name": "ArduPilot Wiki",
@@ -13,7 +13,7 @@
   },
   "mavlink/qgroundcontrol": {
     "name": "QGroundControl",
-    "summary": "Ground control station: MAVLink COMMAND_INT support, flight-mode list and mission command handling."
+    "summary": "Ground control station: MAVLink COMMAND_INT support, flight-mode list, mission command handling and setup pages for parameters PX4 v1.18 renamed."
   },
   "carla-simulator/carla": {
     "name": "CARLA",
@@ -25,7 +25,7 @@
   },
   "ArduPilot/MAVProxy": {
     "name": "MAVProxy",
-    "summary": "MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp and current parameter names in modules."
+    "summary": "MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp, current parameter names in modules and tuneopt options."
   },
   "absmach/magistrala": {
     "name": "Magistrala",
