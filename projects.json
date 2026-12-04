@@ -89,6 +89,6 @@
   },
   "mavlink/rust-mavlink": {
     "name": "rust-mavlink",
-    "summary": "Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped."
+    "summary": "Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped, and bitmask fields in dialects loaded at runtime default to no flags set."
   }
 }
