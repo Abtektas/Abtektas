@@ -24,7 +24,13 @@ Read-only macOS check for hidden crypto miners (XMRig) and the LaunchAgents that
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**83** pull requests to **23** projects · ✅ 64 merged · 👍 3 approved · ⏳ 11 in review · 📝 1 draft · ✖️ 4 closed
+**84** pull requests to **23** projects · ✅ 65 merged · 👍 2 approved · ⏳ 12 in review · 📝 1 draft · ✖️ 4 closed
+
+#### [rust-mavlink](https://github.com/mavlink/rust-mavlink)
+Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped, and bitmask fields in dialects loaded at runtime default to no flags set.
+
+- ⏳ [dynamic: default bitmask enums to no flags set](https://github.com/mavlink/rust-mavlink/pull/582) <sub>in review, opened Dec 4, 2026</sub>
+- ✅ [bindgen: keep unknown enum values in an Unknown variant](https://github.com/mavlink/rust-mavlink/pull/580) <sub>merged Dec 3, 2026</sub>
 
 #### [QGroundControl](https://github.com/mavlink/qgroundcontrol)
 Ground control station: MAVLink COMMAND_INT support, flight-mode list, mission command handling and setup pages for parameters PX4 v1.18 renamed.
@@ -56,11 +62,6 @@ Drone flight stack: QuadPlane tailsitter setup, Sub motor detection with a new a
 - ✅ [autotest: fix and re-enable Plane.TerrainRally](https://github.com/ArduPilot/ardupilot/pull/34517) <sub>merged Oct 12, 2026</sub>
 - ⏳ [Plane: set tailsitter enable before creating the VTOL AHRS view](https://github.com/ArduPilot/ardupilot/pull/34643) <sub>in review, opened Oct 6, 2026</sub>
 - ✅ [AP_HAL: fix DSP_test reading past the end of gyro_frames](https://github.com/ArduPilot/ardupilot/pull/34502) <sub>merged Oct 6, 2026</sub>
-
-#### [rust-mavlink](https://github.com/mavlink/rust-mavlink)
-Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped.
-
-- 👍 [bindgen: keep unknown enum values in an Unknown variant](https://github.com/mavlink/rust-mavlink/pull/580) <sub>approved, opened Nov 25, 2026</sub>
 
 #### [pyulog](https://github.com/PX4/pyulog)
 Python ULog parser: data messages with their trailing padding field logged and data in appended sections, found by cross-checking five ULog parsers; CI on current Python versions.
@@ -202,4 +203,4 @@ Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Si
 - ⏳ [mlxrunner: load gemma4 experts in the mlx-lm switch_glu layout](https://github.com/ollama/ollama/pull/18631) <sub>in review, opened Sep 24, 2026</sub>
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Last updated Dec 3, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
+<sub>Last updated Dec 4, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
