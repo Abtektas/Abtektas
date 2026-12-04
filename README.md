@@ -24,7 +24,20 @@ Read-only macOS check for hidden crypto miners (XMRig) and the LaunchAgents that
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**84** pull requests to **23** projects · ✅ 65 merged · 👍 2 approved · ⏳ 12 in review · 📝 1 draft · ✖️ 4 closed
+**84** pull requests to **23** projects · ✅ 67 merged · ⏳ 12 in review · 📝 1 draft · ✖️ 4 closed
+
+#### [Gazebo Sensors](https://github.com/gazebosim/gz-sensors)
+Robot simulator sensor models: air pressure sensor SDF configuration.
+
+- ✅ [Load reference_altitude from SDF in AirPressureSensor](https://github.com/gazebosim/gz-sensors/pull/684) <sub>merged Dec 4, 2026</sub>
+
+#### [ArduPilot](https://github.com/ArduPilot/ardupilot)
+Drone flight stack: QuadPlane tailsitter setup, Sub motor detection with a new autotest, SITL autotest and HAL test fixes.
+
+- ✅ [Sub: fix two motor detection problems and add a MotorDetect autotest](https://github.com/ArduPilot/ardupilot/pull/35388) <sub>merged Dec 4, 2026</sub>
+- ✅ [autotest: fix and re-enable Plane.TerrainRally](https://github.com/ArduPilot/ardupilot/pull/34517) <sub>merged Oct 12, 2026</sub>
+- ⏳ [Plane: set tailsitter enable before creating the VTOL AHRS view](https://github.com/ArduPilot/ardupilot/pull/34643) <sub>in review, opened Oct 6, 2026</sub>
+- ✅ [AP_HAL: fix DSP_test reading past the end of gyro_frames](https://github.com/ArduPilot/ardupilot/pull/34502) <sub>merged Oct 6, 2026</sub>
 
 #### [rust-mavlink](https://github.com/mavlink/rust-mavlink)
 Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped, and bitmask fields in dialects loaded at runtime default to no flags set.
@@ -54,14 +67,6 @@ MAVLink proxy and command-line ground station: console completion, the OpenDrone
 MAVLink developer guide: the system ID page names ArduPilot 4.7's MAV_SYSID instead of the renamed SYSID_THISMAV, with a link that resolves again.
 
 - ✅ [mavlink_id_assignment: ArduPilot system ID parameter is MAV_SYSID since 4.7](https://github.com/mavlink/mavlink-devguide/pull/804) <sub>merged Nov 26, 2026</sub>
-
-#### [ArduPilot](https://github.com/ArduPilot/ardupilot)
-Drone flight stack: QuadPlane tailsitter setup, Sub motor detection with a new autotest, SITL autotest and HAL test fixes.
-
-- 👍 [Sub: fix two motor detection problems and add a MotorDetect autotest](https://github.com/ArduPilot/ardupilot/pull/35388) <sub>approved, opened Nov 25, 2026</sub>
-- ✅ [autotest: fix and re-enable Plane.TerrainRally](https://github.com/ArduPilot/ardupilot/pull/34517) <sub>merged Oct 12, 2026</sub>
-- ⏳ [Plane: set tailsitter enable before creating the VTOL AHRS view](https://github.com/ArduPilot/ardupilot/pull/34643) <sub>in review, opened Oct 6, 2026</sub>
-- ✅ [AP_HAL: fix DSP_test reading past the end of gyro_frames](https://github.com/ArduPilot/ardupilot/pull/34502) <sub>merged Oct 6, 2026</sub>
 
 #### [pyulog](https://github.com/PX4/pyulog)
 Python ULog parser: data messages with their trailing padding field logged and data in appended sections, found by cross-checking five ULog parsers; CI on current Python versions.
@@ -165,11 +170,6 @@ Gazebo simulation models for PX4 SITL: unique joint names in the differential ro
 Flight log analysis for ULog files: an analyzer for lost EKF position aiding.
 
 - 📝 [Add position_aiding_loss analyzer](https://github.com/PX4/flight-review-rs/pull/58) <sub>draft, opened Nov 6, 2026</sub>
-
-#### [Gazebo Sensors](https://github.com/gazebosim/gz-sensors)
-Robot simulator sensor models: air pressure sensor SDF configuration.
-
-- 👍 [Load reference_altitude from SDF in AirPressureSensor](https://github.com/gazebosim/gz-sensors/pull/684) <sub>approved, opened Oct 18, 2026</sub>
 
 #### [Magistrala](https://github.com/absmach/magistrala)
 IoT platform: message reader time bounds, CLI docs and certificate Makefile fixes.
