@@ -24,7 +24,24 @@ Read-only macOS check for hidden crypto miners (XMRig) and the LaunchAgents that
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**84** pull requests to **23** projects · ✅ 68 merged · ⏳ 11 in review · 📝 1 draft · ✖️ 4 closed
+**85** pull requests to **23** projects · ✅ 69 merged · ⏳ 10 in review · 📝 1 draft · ✖️ 5 closed
+
+#### [MAVProxy](https://github.com/ArduPilot/MAVProxy)
+MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp, current parameter names in modules and tuneopt options.
+
+- ✅ [tuneopt: correct the Copter 3.6 options and hint at RCn_OPTION 219](https://github.com/ArduPilot/MAVProxy/pull/1812) <sub>merged Dec 6, 2026</sub>
+- ✅ [tuneopt, misc, instructor: use current parameter names](https://github.com/ArduPilot/MAVProxy/pull/1801) <sub>merged Nov 30, 2026</sub>
+- ✅ [OpenDroneID: use the UTC epoch for the 2019 timestamp](https://github.com/ArduPilot/MAVProxy/pull/1767) <sub>merged Oct 8, 2026</sub>
+- ✅ [rline: don't let a short completion rule break the others](https://github.com/ArduPilot/MAVProxy/pull/1765) <sub>merged Oct 1, 2026</sub>
+
+#### [ArduPilot](https://github.com/ArduPilot/ardupilot)
+Drone flight stack: QuadPlane tailsitter setup, Sub motor detection with a new autotest, SITL autotest and HAL test fixes.
+
+- ✖️ [autotest: add Sub TetherTurns test](https://github.com/ArduPilot/ardupilot/pull/35567) <sub>closed Dec 6, 2026</sub>
+- ✅ [Sub: fix two motor detection problems and add a MotorDetect autotest](https://github.com/ArduPilot/ardupilot/pull/35388) <sub>merged Dec 4, 2026</sub>
+- ✅ [autotest: fix and re-enable Plane.TerrainRally](https://github.com/ArduPilot/ardupilot/pull/34517) <sub>merged Oct 12, 2026</sub>
+- ⏳ [Plane: set tailsitter enable before creating the VTOL AHRS view](https://github.com/ArduPilot/ardupilot/pull/34643) <sub>in review, opened Oct 6, 2026</sub>
+- ✅ [AP_HAL: fix DSP_test reading past the end of gyro_frames](https://github.com/ArduPilot/ardupilot/pull/34502) <sub>merged Oct 6, 2026</sub>
 
 #### [rust-mavlink](https://github.com/mavlink/rust-mavlink)
 Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped, and bitmask fields in dialects loaded at runtime default to no flags set.
@@ -37,14 +54,6 @@ Robot simulator sensor models: air pressure sensor SDF configuration.
 
 - ✅ [Load reference_altitude from SDF in AirPressureSensor](https://github.com/gazebosim/gz-sensors/pull/684) <sub>merged Dec 4, 2026</sub>
 
-#### [ArduPilot](https://github.com/ArduPilot/ardupilot)
-Drone flight stack: QuadPlane tailsitter setup, Sub motor detection with a new autotest, SITL autotest and HAL test fixes.
-
-- ✅ [Sub: fix two motor detection problems and add a MotorDetect autotest](https://github.com/ArduPilot/ardupilot/pull/35388) <sub>merged Dec 4, 2026</sub>
-- ✅ [autotest: fix and re-enable Plane.TerrainRally](https://github.com/ArduPilot/ardupilot/pull/34517) <sub>merged Oct 12, 2026</sub>
-- ⏳ [Plane: set tailsitter enable before creating the VTOL AHRS view](https://github.com/ArduPilot/ardupilot/pull/34643) <sub>in review, opened Oct 6, 2026</sub>
-- ✅ [AP_HAL: fix DSP_test reading past the end of gyro_frames](https://github.com/ArduPilot/ardupilot/pull/34502) <sub>merged Oct 6, 2026</sub>
-
 #### [QGroundControl](https://github.com/mavlink/qgroundcontrol)
 Ground control station: MAVLink COMMAND_INT support, flight-mode list, mission command handling and setup pages for parameters PX4 v1.18 renamed.
 
@@ -54,14 +63,6 @@ Ground control station: MAVLink COMMAND_INT support, flight-mode list, mission c
 - ✖️ [test(Vehicle): port SetHomeTest to the current GPS position API](https://github.com/mavlink/qgroundcontrol/pull/15311) <sub>closed Oct 16, 2026</sub>
 - ✅ [fix(Vehicle): send DO_SET_HOME as COMMAND_INT when supported](https://github.com/mavlink/qgroundcontrol/pull/15186) <sub>merged Oct 15, 2026</sub>
 - ✅ [fix(MissionManager): restore mission commands lost to broken enum translations](https://github.com/mavlink/qgroundcontrol/pull/15185) <sub>merged Sep 29, 2026</sub>
-
-#### [MAVProxy](https://github.com/ArduPilot/MAVProxy)
-MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp, current parameter names in modules and tuneopt options.
-
-- ⏳ [tuneopt: correct the Copter 3.6 options and hint at RCn_OPTION 219](https://github.com/ArduPilot/MAVProxy/pull/1812) <sub>in review, opened Dec 2, 2026</sub>
-- ✅ [tuneopt, misc, instructor: use current parameter names](https://github.com/ArduPilot/MAVProxy/pull/1801) <sub>merged Nov 30, 2026</sub>
-- ✅ [OpenDroneID: use the UTC epoch for the 2019 timestamp](https://github.com/ArduPilot/MAVProxy/pull/1767) <sub>merged Oct 8, 2026</sub>
-- ✅ [rline: don't let a short completion rule break the others](https://github.com/ArduPilot/MAVProxy/pull/1765) <sub>merged Oct 1, 2026</sub>
 
 #### [MAVLink Developer Guide](https://github.com/mavlink/mavlink-devguide)
 MAVLink developer guide: the system ID page names ArduPilot 4.7's MAV_SYSID instead of the renamed SYSID_THISMAV, with a link that resolves again.
@@ -203,4 +204,4 @@ Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Si
 - ⏳ [mlxrunner: load gemma4 experts in the mlx-lm switch_glu layout](https://github.com/ollama/ollama/pull/18631) <sub>in review, opened Sep 24, 2026</sub>
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Last updated Dec 5, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
+<sub>Last updated Dec 6, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
