@@ -24,7 +24,34 @@ Read-only macOS check for hidden crypto miners (XMRig) and the LaunchAgents that
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**85** pull requests to **23** projects · ✅ 69 merged · ⏳ 10 in review · 📝 1 draft · ✖️ 5 closed
+**85** pull requests to **23** projects · ✅ 71 merged · 👍 1 approved · ⏳ 7 in review · 📝 1 draft · ✖️ 5 closed
+
+#### [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot)
+Drone flight stack: v1.17 to v1.18 upgrade path (parameter migration script, upgrade notes, EKF2 and heater settings), parameter metadata, board config cleanup and Offboard fixes.
+
+- ✅ [fix(kconfig): fail on undefined board symbols and drop stale ones](https://github.com/PX4/PX4-Autopilot/pull/29670) <sub>merged Dec 8, 2026</sub>
+- ✅ [fix(tools): drop COM_FLTT_LOW_ACT when converting v1.17 parameter files](https://github.com/PX4/PX4-Autopilot/pull/29874) <sub>merged Dec 7, 2026</sub>
+- ✅ [feat(tools): add a script to convert v1.17 parameter files \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29830) <sub>merged Nov 18, 2026</sub>
+- ✅ [fix(metadata): document the parameters that moved to yaml files \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29770) <sub>merged Nov 16, 2026</sub>
+- ✅ [fix(ekf2): keep v1.17 auxiliary global position settings on upgrade \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29541) <sub>merged Nov 11, 2026</sub>
+- ⏳ [fix(module_config): count reverse range bits from the first channel](https://github.com/PX4/PX4-Autopilot/pull/29679) <sub>in review, opened Nov 7, 2026</sub>
+- ✅ [feat(tools): add a script to convert v1.17 parameter files for v1.18](https://github.com/PX4/PX4-Autopilot/pull/29363) <sub>merged Nov 6, 2026</sub>
+- ✅ [docs(instructions): require an upgrade path for removed parameters](https://github.com/PX4/PX4-Autopilot/pull/29637) <sub>merged Nov 5, 2026</sub>
+- 👍 [fix(metadata): read all parameter yaml files and check none is left out](https://github.com/PX4/PX4-Autopilot/pull/29636) <sub>approved, opened Nov 5, 2026</sub>
+- ✅ [docs(releases): add v1.17 upgrade notes for parameter files, failsafes and defaults](https://github.com/PX4/PX4-Autopilot/pull/29356) <sub>merged Nov 2, 2026</sub>
+- ✅ [fix(ekf2): keep v1.17 auxiliary global position settings on upgrade](https://github.com/PX4/PX4-Autopilot/pull/29351) <sub>merged Oct 30, 2026</sub>
+- ✅ [fix(metadata): document the parameters that moved to yaml files](https://github.com/PX4/PX4-Autopilot/pull/29389) <sub>merged Oct 30, 2026</sub>
+- ✅ [fix(fw_mode_manager): ignore setpoints from before Offboard \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29465) <sub>merged Oct 30, 2026</sub>
+- ✅ [fix(fw_mode_manager): ignore setpoints from before Offboard](https://github.com/PX4/PX4-Autopilot/pull/29279) <sub>merged Oct 27, 2026</sub>
+- ✅ [fix(heater): keep v1.17 heater settings on upgrade \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29360) <sub>merged Oct 21, 2026</sub>
+- ✖️ [fix(control_allocation): scale thrust by the actuators producing it](https://github.com/PX4/PX4-Autopilot/pull/28953) <sub>closed Oct 21, 2026</sub>
+- ✅ [fix(heater): keep v1.17 heater settings on upgrade](https://github.com/PX4/PX4-Autopilot/pull/29354) <sub>merged Oct 20, 2026</sub>
+- ✅ [fix(mc_raptor): build with clang](https://github.com/PX4/PX4-Autopilot/pull/29276) <sub>merged Oct 16, 2026</sub>
+- ✅ [fix(airframes): set CA_ROTOR_COUNT in three airframe scripts](https://github.com/PX4/PX4-Autopilot/pull/29274) <sub>merged Oct 16, 2026</sub>
+- ✅ [\[BACKPORT 1.18\] fix(fw_mode_manager): clear the course setpoint in Offboard \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29025) <sub>merged Oct 8, 2026</sub>
+- ✅ [fix(rover): silence missing HIWONDER_EMM_EN on builds without the driver](https://github.com/PX4/PX4-Autopilot/pull/28887) <sub>merged Oct 5, 2026</sub>
+- ⏳ [fix(ekf2): stop the test replay at the end of the sensor data](https://github.com/PX4/PX4-Autopilot/pull/28958) <sub>in review, opened Oct 1, 2026</sub>
+- ✅ [fix(fw_mode_manager): clear the course setpoint in Offboard](https://github.com/PX4/PX4-Autopilot/pull/28920) <sub>merged Sep 30, 2026</sub>
 
 #### [MAVProxy](https://github.com/ArduPilot/MAVProxy)
 MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp, current parameter names in modules and tuneopt options.
@@ -135,33 +162,6 @@ MAVLink to ROS 2 bridge: missing PX4 custom flight modes, including the Position
 
 - ✅ [mavros: add missing PX4 custom modes and POSCTL sub modes](https://github.com/mavlink/mavros/pull/2371) <sub>merged Nov 21, 2026</sub>
 
-#### [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot)
-Drone flight stack: v1.17 to v1.18 upgrade path (parameter migration script, upgrade notes, EKF2 and heater settings), parameter metadata, board config cleanup and Offboard fixes.
-
-- ⏳ [fix(tools): drop COM_FLTT_LOW_ACT when converting v1.17 parameter files](https://github.com/PX4/PX4-Autopilot/pull/29874) <sub>in review, opened Nov 18, 2026</sub>
-- ✅ [feat(tools): add a script to convert v1.17 parameter files \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29830) <sub>merged Nov 18, 2026</sub>
-- ✅ [fix(metadata): document the parameters that moved to yaml files \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29770) <sub>merged Nov 16, 2026</sub>
-- ✅ [fix(ekf2): keep v1.17 auxiliary global position settings on upgrade \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29541) <sub>merged Nov 11, 2026</sub>
-- ⏳ [fix(module_config): count reverse range bits from the first channel](https://github.com/PX4/PX4-Autopilot/pull/29679) <sub>in review, opened Nov 7, 2026</sub>
-- ⏳ [fix(kconfig): fail on undefined board symbols and drop stale ones](https://github.com/PX4/PX4-Autopilot/pull/29670) <sub>in review, opened Nov 6, 2026</sub>
-- ✅ [feat(tools): add a script to convert v1.17 parameter files for v1.18](https://github.com/PX4/PX4-Autopilot/pull/29363) <sub>merged Nov 6, 2026</sub>
-- ✅ [docs(instructions): require an upgrade path for removed parameters](https://github.com/PX4/PX4-Autopilot/pull/29637) <sub>merged Nov 5, 2026</sub>
-- ⏳ [fix(metadata): read all parameter yaml files and check none is left out](https://github.com/PX4/PX4-Autopilot/pull/29636) <sub>in review, opened Nov 5, 2026</sub>
-- ✅ [docs(releases): add v1.17 upgrade notes for parameter files, failsafes and defaults](https://github.com/PX4/PX4-Autopilot/pull/29356) <sub>merged Nov 2, 2026</sub>
-- ✅ [fix(ekf2): keep v1.17 auxiliary global position settings on upgrade](https://github.com/PX4/PX4-Autopilot/pull/29351) <sub>merged Oct 30, 2026</sub>
-- ✅ [fix(metadata): document the parameters that moved to yaml files](https://github.com/PX4/PX4-Autopilot/pull/29389) <sub>merged Oct 30, 2026</sub>
-- ✅ [fix(fw_mode_manager): ignore setpoints from before Offboard \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29465) <sub>merged Oct 30, 2026</sub>
-- ✅ [fix(fw_mode_manager): ignore setpoints from before Offboard](https://github.com/PX4/PX4-Autopilot/pull/29279) <sub>merged Oct 27, 2026</sub>
-- ✅ [fix(heater): keep v1.17 heater settings on upgrade \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29360) <sub>merged Oct 21, 2026</sub>
-- ✖️ [fix(control_allocation): scale thrust by the actuators producing it](https://github.com/PX4/PX4-Autopilot/pull/28953) <sub>closed Oct 21, 2026</sub>
-- ✅ [fix(heater): keep v1.17 heater settings on upgrade](https://github.com/PX4/PX4-Autopilot/pull/29354) <sub>merged Oct 20, 2026</sub>
-- ✅ [fix(mc_raptor): build with clang](https://github.com/PX4/PX4-Autopilot/pull/29276) <sub>merged Oct 16, 2026</sub>
-- ✅ [fix(airframes): set CA_ROTOR_COUNT in three airframe scripts](https://github.com/PX4/PX4-Autopilot/pull/29274) <sub>merged Oct 16, 2026</sub>
-- ✅ [\[BACKPORT 1.18\] fix(fw_mode_manager): clear the course setpoint in Offboard \[1.18\]](https://github.com/PX4/PX4-Autopilot/pull/29025) <sub>merged Oct 8, 2026</sub>
-- ✅ [fix(rover): silence missing HIWONDER_EMM_EN on builds without the driver](https://github.com/PX4/PX4-Autopilot/pull/28887) <sub>merged Oct 5, 2026</sub>
-- ⏳ [fix(ekf2): stop the test replay at the end of the sensor data](https://github.com/PX4/PX4-Autopilot/pull/28958) <sub>in review, opened Oct 1, 2026</sub>
-- ✅ [fix(fw_mode_manager): clear the course setpoint in Offboard](https://github.com/PX4/PX4-Autopilot/pull/28920) <sub>merged Sep 30, 2026</sub>
-
 #### [PX4 Gazebo Models](https://github.com/PX4/PX4-gazebo-models)
 Gazebo simulation models for PX4 SITL: unique joint names in the differential rover model.
 
@@ -204,4 +204,4 @@ Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Si
 - ⏳ [mlxrunner: load gemma4 experts in the mlx-lm switch_glu layout](https://github.com/ollama/ollama/pull/18631) <sub>in review, opened Sep 24, 2026</sub>
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Last updated Dec 6, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
+<sub>Last updated Dec 8, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
