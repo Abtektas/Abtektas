@@ -24,7 +24,12 @@ Read-only macOS check for hidden crypto miners (XMRig) and the LaunchAgents that
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**85** pull requests to **23** projects · ✅ 72 merged · 👍 1 approved · ⏳ 6 in review · 📝 1 draft · ✖️ 5 closed
+**85** pull requests to **23** projects · ✅ 73 merged · 👍 1 approved · ⏳ 5 in review · 📝 1 draft · ✖️ 5 closed
+
+#### [pymavlink](https://github.com/ArduPilot/pymavlink)
+MAVLink Python library and code generators: Swift generator fix.
+
+- ✅ [generator: Swift: use the XML bitmask attribute for option sets](https://github.com/ArduPilot/pymavlink/pull/1299) <sub>merged Dec 11, 2026</sub>
 
 #### [QGroundControl](https://github.com/mavlink/qgroundcontrol)
 Ground control station: MAVLink COMMAND_INT support, flight-mode list, mission command handling and setup pages for parameters PX4 v1.18 renamed.
@@ -193,15 +198,10 @@ Autonomous-driving simulator: Python API agents, examples and docs.
 - ✅ [fix(agents): handle a missing incoming waypoint in BehaviorAgent](https://github.com/carla-simulator/carla/pull/9912) <sub>merged Sep 29, 2026</sub>
 - ✅ [fix(python): honour --show-* flags in no_rendering_mode map cache](https://github.com/carla-simulator/carla/pull/9910) <sub>merged Sep 29, 2026</sub>
 
-#### [pymavlink](https://github.com/ArduPilot/pymavlink)
-MAVLink Python library and code generators: Swift generator fix.
-
-- ⏳ [generator: Swift: use the XML bitmask attribute for option sets](https://github.com/ArduPilot/pymavlink/pull/1299) <sub>in review, opened Oct 1, 2026</sub>
-
 #### [Ollama](https://github.com/ollama/ollama)
 Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Silicon.
 
 - ⏳ [mlxrunner: load gemma4 experts in the mlx-lm switch_glu layout](https://github.com/ollama/ollama/pull/18631) <sub>in review, opened Sep 24, 2026</sub>
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Last updated Dec 10, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
+<sub>Last updated Dec 11, 2026 by [GitHub Actions](.github/workflows/update-readme.yml)</sub>
