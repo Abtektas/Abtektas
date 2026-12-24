@@ -9,8 +9,14 @@ I'm Burak, based in Oslo. I contribute upstream to open-source drone autopilots 
 
 ### Projects
 
-#### [RSmail](https://github.com/Abtektas/RSmail)
-Local-first Gmail desktop client for macOS in Rust (Tauri, IMAP, SQLite): offline reading and search, remote images blocked by default, and a read-only MCP server. Early development.
+#### [AllDrop](https://github.com/Abtektas/alldrop)
+Sends files between Linux, Windows and macOS computers on the same network, and to phones through the browser. One small Go program: no installation, account or cloud.
+
+#### [Deskling](https://github.com/Abtektas/Deskling)
+Native macOS chat app in Swift for Apple's on-device model, with a few Mac tools and an optional daily brief of events, reminders and news. An experiment, early version.
+
+#### [Roligmail](https://github.com/Abtektas/Roligmail)
+Local-first Gmail desktop client for macOS in Rust (Tauri, IMAP, SQLite): offline reading and search, writing with undo send, translation and summaries made on the Mac, and a read-only MCP server. Early development.
 
 #### [param-lineage](https://github.com/Abtektas/param-lineage)
 Parameter history of PX4 releases since v1.12.0: renames, conversions and replacements as data, plus an offline upgrade check for saved parameter files.
