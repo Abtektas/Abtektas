@@ -6,6 +6,9 @@ they do not own, groups them by project, marks each one with its status
 (merged, approved, changes requested, in review, draft, closed) and rewrites
 the block between the <!-- CONTRIBUTIONS:START/END --> markers in README.md.
 
+Each project is one collapsed <details> entry: name, status counts and a
+one-line summary stay visible, the pull request list opens on click.
+
 Project names and one-line summaries come from projects.json; a project
 missing from that file falls back to its repository name and description.
 
@@ -16,6 +19,7 @@ public data is read).
 """
 
 import datetime
+import html
 import json
 import os
 import pathlib
@@ -157,10 +161,16 @@ def render(prs, projects):
         meta = projects.get(full_name, {})
         name = meta.get("name", repo["name"])
         summary = meta.get("summary") or repo["description"] or ""
-        out += ["", f"#### [{name}]({repo['url']})"]
+        head = (
+            f'<b><a href="{repo["url"]}">{html.escape(name)}</a></b>'
+            f" · {summarize(items)}"
+        )
         if summary:
-            out += [summary, ""]
+            head += f"<br>{html.escape(summary)}"
+        # GitHub needs the blank lines to render the list inside as Markdown.
+        out += ["", "<details>", f"<summary>{head}</summary>", ""]
         out += [render_pr(pr) for pr in items]
+        out += ["", "</details>"]
     return "\n".join(out)
 
 

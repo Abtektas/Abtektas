@@ -1,19 +1,19 @@
 {
   "PX4/PX4-Autopilot": {
     "name": "PX4 Autopilot",
-    "summary": "Drone flight stack: v1.17 to v1.18 upgrade path (parameter migration script, upgrade notes, EKF2 and heater settings), parameter metadata, board config cleanup and Offboard fixes."
+    "summary": "Drone flight stack: v1.17 to v1.18 upgrade path, parameter metadata, board configs, Offboard fixes."
   },
   "ArduPilot/ardupilot": {
     "name": "ArduPilot",
-    "summary": "Drone flight stack: QuadPlane tailsitter setup, Sub motor detection with a new autotest, SITL autotest and HAL test fixes."
+    "summary": "Drone flight stack: Sub motor detection, tailsitter setup, autotest and HAL test fixes."
   },
   "ArduPilot/ardupilot_wiki": {
     "name": "ArduPilot Wiki",
-    "summary": "ArduPilot documentation: pages updated to current parameter names (4.7 position controller, rangefinder and QuadPlane tuning, 4.5 relay pins, GPS and MAV_SYSID), removed ones dropped and SITL examples fixed."
+    "summary": "ArduPilot documentation: current parameter names and working SITL examples."
   },
   "mavlink/qgroundcontrol": {
     "name": "QGroundControl",
-    "summary": "Ground control station: MAVLink COMMAND_INT support, flight-mode list, mission command handling and setup pages for parameters PX4 v1.18 renamed."
+    "summary": "Ground control station: COMMAND_INT support, flight modes, mission commands, PX4 v1.18 setup pages."
   },
   "carla-simulator/carla": {
     "name": "CARLA",
@@ -21,15 +21,15 @@
   },
   "ollama/ollama": {
     "name": "Ollama",
-    "summary": "Local LLM runtime: MLX runner and Gemma 4 mixture-of-experts loading on Apple Silicon."
+    "summary": "Local LLM runtime: Gemma 4 mixture-of-experts loading on Apple Silicon."
   },
   "ArduPilot/MAVProxy": {
     "name": "MAVProxy",
-    "summary": "MAVLink proxy and command-line ground station: console completion, the OpenDroneID timestamp, current parameter names in modules and tuneopt options."
+    "summary": "MAVLink ground station: console completion, OpenDroneID timestamp, current parameter names."
   },
   "absmach/magistrala": {
     "name": "Magistrala",
-    "summary": "IoT platform: message reader time bounds, CLI docs and certificate Makefile fixes."
+    "summary": "IoT platform: message reader time bounds, CLI docs, certificate Makefile."
   },
   "ArduPilot/pymavlink": {
     "name": "pymavlink",
@@ -37,58 +37,58 @@
   },
   "astroautomata/PySR": {
     "name": "PySR",
-    "summary": "Symbolic regression library: pandas DataFrame column-name handling."
+    "summary": "Symbolic regression library: DataFrame column names."
   },
   "gazebosim/gz-sensors": {
     "name": "Gazebo Sensors",
-    "summary": "Robot simulator sensor models: air pressure sensor SDF configuration."
+    "summary": "Robot simulator sensor models: air pressure sensor configuration."
   },
   "PX4/PX4-gazebo-models": {
     "name": "PX4 Gazebo Models",
-    "summary": "Gazebo simulation models for PX4 SITL: unique joint names in the differential rover model."
+    "summary": "Simulation models for PX4: joint names in the differential rover."
   },
   "PX4/flight-review-rs": {
     "name": "flight-review-rs",
-    "summary": "Flight log analysis for ULog files: an analyzer for lost EKF position aiding."
+    "summary": "Flight log analysis: analyzer for lost EKF position aiding."
   },
   "PX4/flight_review": {
     "name": "Flight Review",
-    "summary": "Web log viewer behind logs.px4.io: Airspeed plot and airspeed temperature restored for logs from newer PX4 releases."
+    "summary": "Web log viewer behind logs.px4.io: Airspeed plot for newer PX4 logs."
   },
   "mavlink/mavros": {
     "name": "MAVROS",
-    "summary": "MAVLink to ROS 2 bridge: missing PX4 custom flight modes, including the Position Slow and Orbit sub modes."
+    "summary": "MAVLink to ROS 2 bridge: missing PX4 flight modes."
   },
   "Auterion/px4-ros2-interface-lib": {
     "name": "PX4 ROS 2 Interface Library",
-    "summary": "C++ library for controlling PX4 from ROS 2: release branches pinned to the matching px4_msgs branch, odometry docs."
+    "summary": "C++ library for controlling PX4 from ROS 2: pinned px4_msgs branches, odometry docs."
   },
   "bluenviron/gomavlib": {
     "name": "gomavlib",
-    "summary": "Go MAVLink library: CRC extra of messages with a single char field, found by cross-checking every message against pymavlink."
+    "summary": "Go MAVLink library: CRC extra of messages with a single char field."
   },
   "foxglove/mcap": {
     "name": "MCAP",
-    "summary": "Robotics log file format with readers in six languages: cross-language scan of spec edge cases, Swift streamed reader fix for empty chunks."
+    "summary": "Robotics log format: empty chunks in the Swift streamed reader."
   },
   "PX4/ulog_cpp": {
     "name": "ulog_cpp",
-    "summary": "C++ ULog reader and writer: reading appended data and a bounds check in the string reader, found by cross-checking five ULog parsers."
+    "summary": "C++ ULog reader and writer: appended data and a string bounds check."
   },
   "PX4/pyulog": {
     "name": "pyulog",
-    "summary": "Python ULog parser: data messages with their trailing padding field logged and data in appended sections, found by cross-checking five ULog parsers; CI on current Python versions."
+    "summary": "Python ULog parser: trailing padding, appended data, CI on current Python versions."
   },
   "mavlink/mavlink": {
     "name": "MAVLink",
-    "summary": "MAVLink message definitions: TUNE_FORMAT marked as a bitmask, so strict-enum parsers such as rust-mavlink accept vehicles that support both tune formats."
+    "summary": "MAVLink message definitions: TUNE_FORMAT marked as a bitmask."
   },
   "mavlink/mavlink-devguide": {
     "name": "MAVLink Developer Guide",
-    "summary": "MAVLink developer guide: the system ID page names ArduPilot 4.7's MAV_SYSID instead of the renamed SYSID_THISMAV, with a link that resolves again."
+    "summary": "MAVLink docs: ArduPilot's current system ID parameter."
   },
   "mavlink/rust-mavlink": {
     "name": "rust-mavlink",
-    "summary": "Rust MAVLink library: messages with enum values the dialect does not know are decoded with the raw value kept, instead of being dropped, and bitmask fields in dialects loaded at runtime default to no flags set."
+    "summary": "Rust MAVLink library: unknown enum values are kept, bitmasks default to no flags set."
   }
 }
