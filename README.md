@@ -14,8 +14,8 @@ I'm Burak, based in Oslo. I contribute upstream to open-source drone autopilots 
 - **[AllDrop](https://github.com/Abtektas/alldrop)**: sends files between Linux, Windows and macOS computers on the same network, and to phones through the browser. No account, no cloud.
 - **[Lectsave](https://github.com/Abtektas/lectsave)**: records lessons on Windows and Mac in 1080p60, with microphone, computer sound and a laser pointer. Trial version.
 - **[Multiplears](https://github.com/Abtektas/multiplears)**: plays a Mac's audio on two or more Bluetooth headphones at once, from the menu bar. Early version.
-- **[Roligmail](https://github.com/Abtektas/Roligmail)**: local-first Gmail client for macOS in Rust, with offline search and translation and summaries made on the Mac. Early development.
-- **[Deskling](https://github.com/Abtektas/Deskling)**: macOS chat app for Apple's on-device model, with a few Mac tools and an optional daily brief. Early version.
+- **[Roligmail](https://github.com/Abtektas/Roligmail)**: local-first mail client in Rust for Gmail and Microsoft 365, on macOS and Linux, with offline reading and search. Early development.
+- **[Deskling](https://github.com/Abtektas/Deskling)**: macOS chat app for Apple's on-device model, with a few Mac tools and an optional daily brief of events, reminders and news.
 - **[mac-miner-check](https://github.com/Abtektas/mac-miner-check)**: read-only macOS check for hidden crypto miners. A quick heuristic, not an antivirus.
 
 **Drone tools**
